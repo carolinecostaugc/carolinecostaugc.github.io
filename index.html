@@ -112,9 +112,7 @@
   .marca-nome{font-family:var(--serif);font-weight:500;font-size:1.55rem;text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
   .menu ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:30px}
   .menu a{text-decoration:none;font-size:.74rem;font-weight:450;letter-spacing:.22em;text-transform:uppercase;position:relative;padding:4px 0}
-  .menu .menu-black{background:#0d0c0b;color:#fff;padding:11px 18px;border-radius:999px}
-  .menu .menu-black:hover{background:#2a2622}
-  .menu a:not(.menu-cta):not(.menu-black)::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--oliva);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+  .menu a:not(.menu-cta)::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--oliva);transform:scaleX(0);transform-origin:left;transition:transform .4s}
   .menu a:hover::after{transform:scaleX(1)}
   .menu .menu-cta{background:var(--oliva);color:var(--cortina);padding:11px 20px;border-radius:999px}
   .menu .menu-cta:hover{background:var(--oliva-fundo)}
@@ -291,6 +289,11 @@
   .servico .num{font-family:var(--serif);font-style:italic;font-weight:700;font-size:1.6rem;line-height:1;color:var(--oliva)}
   .servico h3{font-size:1.9rem}
   .servico p{color:var(--cafe-2);font-size:.96rem}
+  .formatos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);column-gap:clamp(24px,4vw,64px)}
+  .formatos li{display:flex;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--linha)}
+  .formatos .num{font-family:var(--serif);font-style:italic;font-weight:700;font-size:1.35rem;line-height:1;color:var(--oliva);flex:none;width:28px}
+  .formatos b{font-family:var(--serif);font-weight:600;font-size:1.45rem;line-height:1.2;display:block}
+  .formatos p{color:var(--cafe-2);font-size:.95rem;margin-top:4px}
   .servicos-cta{display:flex;justify-content:center;margin-top:clamp(28px,4vw,44px)}
 
   /* =========== FOTOS UGC: faixa que rola sozinha =========== */
@@ -304,32 +307,6 @@
   .foto-ugc{aspect-ratio:var(--proporcao,9/16)}
   .foto-ugc img{height:100%;width:100%;max-width:none;object-fit:cover;display:block}
   .foto-ugc figcaption{position:absolute;left:12px;bottom:12px;background:rgba(244,240,232,.92);color:var(--cafe);font-size:.66rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
-
-  /* =========== BLACK FRIDAY =========== */
-  .blackfriday{background-color:#0d0c0b;background-image:var(--grao);color:var(--cortina);overflow:hidden}
-  .blackfriday::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background-color:#efe7da;background-image:var(--granilite,none);background-size:200px}
-  .bf-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,80px);align-items:center}
-  .bf-selo{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid rgba(244,240,232,.35);border-radius:999px;font-size:.7rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
-  .bf-selo i{width:8px;height:8px;border-radius:50%;background:var(--caramelo)}
-  .blackfriday h2{font-size:clamp(3.4rem,9vw,7.4rem);font-weight:600;line-height:.9;margin:22px 0 24px;letter-spacing:-.02em}
-  .blackfriday h2 em{color:var(--caramelo);font-weight:600}
-  .bf-texto{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.25;font-weight:500;max-width:520px}
-  .bf-sub{color:rgba(244,240,232,.8);margin:14px 0 32px;max-width:480px}
-  .btn-bf{background:var(--cortina);color:#0d0c0b}
-  .btn-bf:hover{background:var(--caramelo);color:#0d0c0b;transform:translateY(-2px)}
-  .bf-pacotes{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-  .bf-pacotes li{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:18px;align-items:center;padding:20px 24px;border:1px solid rgba(244,240,232,.18);border-radius:20px;background:rgba(244,240,232,.04)}
-  .bf-pacotes li:nth-child(2){transform:translateX(-18px)}
-  .bf-pacotes span{grid-row:1/3;font-size:.68rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--caramelo);border-right:1px solid rgba(244,240,232,.18);padding-right:18px}
-  .bf-pacotes b{font-family:var(--serif);font-size:1.5rem;font-weight:600;line-height:1.15}
-  .bf-pacotes small{font-size:.8rem;color:rgba(244,240,232,.7);margin-top:4px}
-  .bf-detalhes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px);margin-top:clamp(48px,6vw,72px)}
-  .bf-bloco{padding:28px 26px 30px;border-radius:22px;background:rgba(244,240,232,.05);border-top:3px solid var(--caramelo)}
-  .bf-bloco h3{font-size:1.9rem;color:var(--cortina);margin-bottom:14px}
-  .bf-bloco p{color:rgba(244,240,232,.82);font-size:.98rem}
-  .bf-bloco ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  .bf-bloco li{font-size:.95rem;color:rgba(244,240,232,.78);line-height:1.45}
-  .bf-bloco li b{display:block;font-weight:500;color:var(--cortina);font-size:1rem}
 
   /* =========== 6. NÚMEROS E DEPOIMENTOS =========== */
   .metricas{display:grid;grid-template-columns:repeat(4,1fr);border-radius:28px;overflow:hidden;background-image:var(--madeira);color:var(--cortina);box-shadow:var(--sombra)}
@@ -400,17 +377,7 @@
   .rodape ul a:hover{border-color:var(--caramelo);color:var(--caramelo)}
   .rodape .base{margin-top:48px;padding-top:24px;border-top:1px solid rgba(244,240,232,.15);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:rgba(244,240,232,.72)}
 
-  /* =========== CARD DE CAPTURA =========== */
-  .captura{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:16px;background:rgba(31,28,25,.6);opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
-  .captura.aberta{opacity:1;visibility:visible}
-  .captura-card{position:relative;width:100%;max-width:460px;max-height:calc(100vh - 32px);overflow:auto;border-radius:24px;background-color:var(--cortina);background-image:var(--linho);box-shadow:0 30px 80px rgba(0,0,0,.45);transform:translateY(20px);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-  .captura.aberta .captura-card{transform:none}
-  .captura-faixa{position:relative;height:84px;display:flex;align-items:center;padding:0 34px;background-color:#0d0c0b;background-image:var(--grao)}
-  .captura-faixa::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background-color:#efe7da;background-image:var(--granilite,none);background-size:200px}
-  .captura-faixa span{font-family:var(--serif);font-size:1.9rem;font-weight:600;color:var(--cortina);letter-spacing:-.01em}
-  .captura-corpo{padding:30px 34px 32px}
-  .captura-corpo h2{font-size:clamp(2rem,5vw,2.5rem);margin:12px 0 10px}
-  .captura-corpo > p{color:var(--cafe-2);margin-bottom:22px;font-size:.95rem}
+  /* Botão de fechar (player de vídeo) */
   .fechar{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--cortina);font-size:1.6rem;line-height:1;cursor:pointer;color:var(--cafe);box-shadow:var(--sombra);z-index:2}
   .fechar:hover{background:var(--areia-clara)}
 
@@ -440,7 +407,7 @@
     .menu ul{flex-direction:column;align-items:stretch;gap:0}
     .menu a{display:block;padding:16px 0;font-size:.8rem;border-bottom:1px solid var(--linha)}
     .menu a::after{display:none}
-    .menu .menu-cta,.menu .menu-black{margin-top:12px;text-align:center;padding:16px;border-bottom:0}
+    .menu .menu-cta{margin-top:12px;text-align:center;padding:16px;border-bottom:0}
     .topo.menu-aberto{background:var(--cortina)}
   }
   @media (max-width:900px){
@@ -450,7 +417,7 @@
     .menu ul{flex-direction:column;align-items:stretch;gap:0}
     .menu a{display:block;padding:16px 0;font-size:.8rem;border-bottom:1px solid var(--linha)}
     .menu a::after{display:none}
-    .menu .menu-cta,.menu .menu-black{margin-top:12px;text-align:center;padding:16px;border-bottom:0}
+    .menu .menu-cta{margin-top:12px;text-align:center;padding:16px;border-bottom:0}
     .palco-fotos{order:-1}
     /* no celular a foto aparece logo abaixo do menu, e o nome fica em uma linha só */
     .capa{padding-top:90px}
@@ -494,12 +461,12 @@
     .filtros::-webkit-scrollbar{display:none}
     .filtro{flex:none}
     .servicos-grid{grid-template-columns:1fr}
+    .formatos{grid-template-columns:1fr}
     .metrica{padding:28px 16px 30px}
     .metrica strong{font-size:2.4rem;white-space:nowrap}
     .metrica span{font-size:.6rem;letter-spacing:.12em}
     .sobre-foto{padding:0 0 22px 22px}
     .credenciais{grid-template-columns:repeat(2,1fr)}
-    .captura-corpo{padding:26px 22px 26px}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -543,7 +510,6 @@
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#trabalhos">Trabalhos</a></li>
         <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#blackfriday" class="menu-black">Black Friday</a></li>
         <li><a href="#numeros">Números</a></li>
         <li><a href="#contato" class="menu-cta">Contato</a></li>
       </ul>
@@ -621,7 +587,7 @@
     <div class="cabeca revelar">
       <span class="rotulo">Destaques</span>
       <h2 id="titulo-destaques">Conteúdos de <em>destaque</em></h2>
-      <p>Quatro vídeos que mostram o meu jeito de criar. Toque em qualquer um para assistir no Instagram.</p>
+      <p>Quatro vídeos que mostram o meu jeito de criar. Toque em qualquer um para assistir aqui mesmo.</p>
     </div>
     <!-- Os cards são gerados pelo array "destaques" no script.
          LINK DO VÍDEO: campo "link" de cada item.
@@ -700,50 +666,10 @@
     <div class="bancada revelar">
       <div class="servicos-grid" id="servicos-grid"></div>
     </div>
+    <h3 class="subtitulo revelar">Formatos de <em>vídeo</em></h3>
+    <ol class="formatos revelar" id="formatos"></ol>
     <div class="servicos-cta revelar">
       <a href="#contato" class="btn btn-cheio">Pedir um orçamento <span class="seta" aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ BLACK FRIDAY ============
-     O botão abre o WhatsApp com uma mensagem pronta. Para trocar o texto, mude o que vem depois de "?text=". -->
-<section class="blackfriday" id="blackfriday" aria-labelledby="titulo-blackfriday">
-  <div class="container bf-grid">
-    <div class="revelar">
-      <span class="bf-selo"><i aria-hidden="true"></i>Por tempo limitado</span>
-      <h2 id="titulo-blackfriday">Black <em>Friday</em></h2>
-      <p class="bf-texto">Pacotes exclusivos para a Black Friday, com preços que só vou liberar agora.</p>
-      <p class="bf-sub">Clique se você tem interesse que eu te mando os pacotes disponíveis.</p>
-      <a class="btn btn-bf" href="https://wa.me/5554991088519?text=Oi%20Caroline!%20Tenho%20interesse%20nos%20pacotes%20da%20Black%20Friday.%20Pode%20me%20mandar%20os%20pacotes%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">Quero ver os pacotes <span class="seta" aria-hidden="true">→</span></a>
-    </div>
-    <ul class="bf-pacotes revelar" aria-label="Pacotes da Black Friday">
-      <li><span>Pacote 01</span><b>Vídeos de aquecimento da Black</b><small>Preço exclusivo, liberado por mensagem</small></li>
-      <li><span>Pacote 02</span><b>Vídeos para Ads</b><small>Preço exclusivo, liberado por mensagem</small></li>
-      <li><span>Pacote 03</span><b>Combo de vídeos para Ads e perfil</b><small>Preço exclusivo, liberado por mensagem</small></li>
-    </ul>
-  </div>
-
-  <div class="container bf-detalhes">
-    <div class="bf-bloco revelar">
-      <h3>Formatos</h3>
-      <ul>
-        <li><b>Lo-fi</b>falando para a câmera</li>
-        <li><b>Unboxing</b>mostrando o produto e os resultados</li>
-        <li><b>Narrado</b>com takes de diversos ângulos e storytelling</li>
-        <li><b>Personagem</b>vídeo criativo para divulgar a oferta</li>
-      </ul>
-    </div>
-    <div class="bf-bloco revelar">
-      <h3>Roteiro</h3>
-      <p>Crio roteiros direcionados para a Black Friday, com ganchos originais que prendem a atenção, estrutura e CTA. Ou sigo o seu roteiro pronto.</p>
-    </div>
-    <div class="bf-bloco revelar">
-      <h3>Prazos</h3>
-      <ul>
-        <li><b>Contrate agora e use depois</b>para garantir os melhores preços do meu trabalho</li>
-        <li><b>Contrate agora e receba o quanto antes</b>para quem quer sair na frente na Black</li>
-      </ul>
     </div>
   </div>
 </section>
@@ -861,34 +787,6 @@
   </div>
 </div>
 
-<!-- ============ CARD DE CAPTURA: ofertas da Black Friday (aparece após 7 segundos, uma vez por visita) ============ -->
-<div class="captura" id="captura" aria-hidden="true">
-  <div class="captura-card" role="dialog" aria-modal="true" aria-labelledby="titulo-captura">
-    <button class="fechar" id="fechar-captura" aria-label="Fechar">×</button>
-    <div class="captura-faixa" aria-hidden="true"><span>Black Friday</span></div>
-    <div class="captura-corpo">
-      <span class="rotulo">Pacotes exclusivos</span>
-      <h2 id="titulo-captura">Quer receber as ofertas de pacotes da <em>Black?</em></h2>
-      <p>Deixe seu nome e e-mail que eu te envio os pacotes da Black Friday, com preços que só vou liberar agora.</p>
-      <form id="form-captura" novalidate>
-        <input type="hidden" name="_subject" value="Pedido de ofertas da Black Friday pelo portfólio">
-        <input type="hidden" name="origem" value="Card das ofertas da Black Friday">
-        <input type="text" name="_gotcha" class="armadilha" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="campo">
-          <label for="c-nome">Nome</label>
-          <input id="c-nome" name="nome" type="text" autocomplete="name" required>
-        </div>
-        <div class="campo">
-          <label for="c-email">E-mail</label>
-          <input id="c-email" name="email" type="email" autocomplete="email" required>
-        </div>
-        <p class="aviso-erro" id="captura-erro" role="alert"></p>
-        <button class="btn btn-cheio" type="submit" style="width:100%">Quero receber</button>
-      </form>
-    </div>
-  </div>
-</div>
-
 <script>
 /* =====================================================================
    DADOS DO PORTFÓLIO: edite aqui sem mexer no HTML
@@ -919,7 +817,8 @@ const marcas = [
   { nome: "União Magistral", logo: "logos/uniao-magistral.png",  altura: 46 },
   { nome: "Nobugs",          logo: "logos/nobugs.webp",          altura: 74 },
   { nome: "Onda Marinha",    logo: "logos/onda-marinha.png",     altura: 52 },
-  { nome: "UCEFF",           logo: "logos/uceff.png",            altura: 40 }
+  { nome: "UCEFF",           logo: "logos/uceff.png",            altura: 40 },
+  { nome: "Abelheiro",       logo: "logos/abelheiro.png",        altura: 60 }
 ];
 
 // Três números da capa.
@@ -931,13 +830,14 @@ const numerosCapa = [
 ];
 
 // Conteúdos de destaque: reels do Instagram que tocam na própria página.
+// video: use no lugar de "instagram" para tocar um vídeo da pasta "videos" (quando ainda não foi postado).
 // instagram: o código do reel, que é a parte do link depois de "reel/" e antes da próxima "/".
 //   Exemplo: instagram.com/reel/DZhvVJ_x18R/?utm_source=... vira "DZhvVJ_x18R".
 // capa: imagem vertical 9:16 do vídeo (um arquivo da pasta "fotos" ou um link). Deixe "" para usar o degradê.
 const destaques = [
   {
     instagram: "DfaNbnMRR9Y",
-    capa: "videos/capas/onda-marinha-inauguracao.jpg",
+    capa: "fotos/capa-onda-marinha.jpg",
     marca: "Onda Marinha",
     numero: "24h",
     rotuloNumero: "vídeo feito de forma rápida para a marca",
@@ -956,13 +856,13 @@ const destaques = [
     gradiente: "g3"
   },
   {
-    instagram: "DZhvVJ_x18R",
-    capa: "fotos/capa-verdi.jpg",
-    marca: "Verdi Natural",
-    numero: "+9 mil",
-    rotuloNumero: "views no Instagram",
-    titulo: "Storytelling emocionante",
-    contexto: "Vídeo feito para a marca Verdi Natural.",
+    video: "videos/abelheiro-meis-premium.mp4",   // vídeo do próprio site (ainda não postado no Instagram)
+    capa: "videos/capas/abelheiro-meis-premium.jpg",
+    marca: "Abelheiro",
+    numero: "Novo",
+    rotuloNumero: "trabalho mais recente",
+    titulo: "Méis premium",
+    contexto: "Vídeo feito para a marca Abelheiro.",
     gradiente: "g1"
   },
   {
@@ -987,6 +887,7 @@ const nichos = ["Maternidade", "Alimentação saudável", "Autocuidado e beleza"
 // Para incluir um vídeo novo, copie uma linha, troque os dados e salve.
 // A ordem desta lista é a ordem em que os vídeos aparecem na aba "Todos".
 const trabalhos = [
+  { nicho: "Alimentação saudável", marca: "Abelheiro",           titulo: "Méis premium",                   video: "videos/abelheiro-meis-premium.mp4",    capa: "videos/capas/abelheiro-meis-premium.jpg",    views: "" },
   { nicho: "Maternidade",          marca: "Lackto",              titulo: "Joia de leite materno",          video: "videos/lackto.mp4",                    capa: "videos/capas/lackto.jpg",                    views: "" },
   { nicho: "Maternidade",          marca: "Onda Marinha",        titulo: "Loja física em Joinville",       video: "videos/onda-marinha-joinville.mp4",    capa: "videos/capas/onda-marinha-joinville.jpg",    views: "" },
   { nicho: "Maternidade",          marca: "Verdi Natural",       titulo: "Kit Sono",                       video: "videos/verdi-kit-sono.mp4",            capa: "videos/capas/verdi-kit-sono.jpg",            views: "" },
@@ -1021,9 +922,11 @@ const trabalhos = [
 // Fotos UGC da faixa que rola sozinha, na ordem em que aparecem (pasta "fotos/ugc").
 // w e h: largura e altura da foto em pixels. legenda: texto pequeno em cima da foto (deixe "" para não mostrar). alt: descrição para leitores de tela.
 const fotosUgc = [
+  { imagem: "fotos/ugc/ugc-abelheiro-mel.jpg",   w: 675, h: 1200, legenda: "Abelheiro", alt: "Caroline segurando o pote de mel de flores de café Abelheiro, com o mel escorrendo da colher" },
   { imagem: "fotos/ugc/ugc-alva.jpg",       w: 675, h: 1200, legenda: "Alva",            alt: "Caroline segurando o stick antifrizz Alva ao lado do rosto" },
   { imagem: "fotos/ugc/ugc-apice.jpg",      w: 675, h: 1200, legenda: "Ápice",           alt: "Caroline com os produtos Nutri Waves da Ápice, de cabelo molhado" },
   { imagem: "fotos/ugc/ugc-omega-kids.jpg", w: 675, h: 1200, legenda: "União Magistral", alt: "Caroline sorrindo com duas caixas de Ômega Kids" },
+  { imagem: "fotos/ugc/ugc-abelheiro-potes.jpg", w: 675, h: 1200, legenda: "Abelheiro", alt: "Potes de mel Abelheiro sobre a bancada, cercados de grãos de café" },
   { imagem: "fotos/ugc/ugc-01.jpg", w: 675, h: 1200, legenda: "Lackto",                   alt: "Mãos de mãe e bebê segurando a joia de leite materno da Lackto" },
   { imagem: "fotos/ugc/ugc-03.jpg", w: 900, h: 1200, legenda: "Lackto",                   alt: "Caroline segurando o pingente de leite materno da Lackto" },
   { imagem: "fotos/ugc/ugc-04.jpg", w: 680, h: 1200, legenda: "Vinagreen",                alt: "Caroline de roupão ao lado do lava roupas e do amaciante Vinagreen" },
@@ -1043,6 +946,20 @@ const servicos = [
   { titulo: "Unboxing", descricao: "A primeira impressão verdadeira de quem abre a caixa, com teste de produto e os detalhes que geram confiança." },
   { titulo: "Publicação no meu perfil", descricao: "O conteúdo publicado no meu Instagram em collab com a sua marca, para alcançar o meu público." },
   { titulo: "Pacote mensal", descricao: "Vídeos todo mês, com planejamento junto com você e prioridade na agenda." }
+];
+
+// Formatos de vídeo (lista abaixo dos serviços)
+const formatos = [
+  { titulo: "Lo-fi / falando para a câmera", descricao: "Conversa natural, como uma indicação de amiga." },
+  { titulo: "Unboxing",                      descricao: "Abrindo e mostrando o produto pela primeira vez, com os detalhes." },
+  { titulo: "Review e depoimento",           descricao: "Minha experiência real de uso e os resultados." },
+  { titulo: "Narrado com storytelling",      descricao: "Takes de vários ângulos com uma história que emociona." },
+  { titulo: "Problema e solução",            descricao: "Começo com a dor do cliente e mostro o produto resolvendo." },
+  { titulo: "Personagem",                    descricao: "Vídeo criativo e encenado, usando minha experiência de atriz." },
+  { titulo: "Tutorial / passo a passo",      descricao: "Como usar o produto na prática." },
+  { titulo: "Rotina",                        descricao: "O produto inserido no meu dia a dia, em casa ou com a família." },
+  { titulo: "Presencial em loja ou evento",  descricao: "Gravação no local, como inaugurações e lojas físicas." },
+  { titulo: "Vídeo para anúncio",            descricao: "Versões com ganchos diferentes, prontas para testar no tráfego pago." }
 ];
 
 // Métricas com contador. valor: número final (use null para mostrar "00").
@@ -1129,8 +1046,8 @@ $("#faixa-trilho").innerHTML = `<ul>${listaMarcas}</ul><ul aria-hidden="true">${
 
 // Destaques
 $("#destaques-grid").innerHTML = destaques.map((d, i) => `
-  <a class="video-card revelar" href="https://www.instagram.com/reel/${esc(d.instagram)}/" target="_blank" rel="noopener"
-     data-instagram="${esc(d.instagram)}" data-titulo="${esc(d.marca)}: ${esc(d.titulo)}"
+  <a class="video-card revelar" href="${d.video ? "#destaques" : `https://www.instagram.com/reel/${esc(d.instagram)}/`}"${d.video ? "" : ` target="_blank" rel="noopener"`}
+     ${d.video ? `data-video="${esc(d.video)}" data-capa="${esc(d.capa || "")}"` : `data-instagram="${esc(d.instagram)}"`} data-titulo="${esc(d.marca)}: ${esc(d.titulo)}"
      aria-label="Assistir ao vídeo ${esc(d.titulo)}, ${esc(d.marca)}, ${esc(d.numero)} ${esc(d.rotuloNumero)}">
     <div class="midia ${d.gradiente || gradientes[i % 5]}">
       ${d.capa ? `<img src="${esc(d.capa)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ""}
@@ -1224,7 +1141,8 @@ $("#destaques-grid").addEventListener("click", (e) => {
   const card = e.target.closest(".video-card");
   if (!card) return;
   e.preventDefault();
-  abrirPlayer(card.dataset.instagram, card.dataset.titulo, "instagram");
+  if (card.dataset.video) abrirPlayer(card.dataset.video, card.dataset.titulo, "arquivo", card.dataset.capa);
+  else abrirPlayer(card.dataset.instagram, card.dataset.titulo, "instagram");
 });
 $("#fechar-player").addEventListener("click", fecharPlayer);
 player.addEventListener("click", (e) => { if (e.target === player) fecharPlayer(); });
@@ -1303,6 +1221,8 @@ $("#servicos-grid").innerHTML = servicos.map((s, i) => `
     <h3>${esc(s.titulo)}</h3>
     <p>${esc(s.descricao)}</p>
   </article>`).join("");
+$("#formatos").innerHTML = formatos.map((f, i) => `
+  <li><span class="num">${String(i + 1).padStart(2, "0")}</span><div><b>${esc(f.titulo)}</b><p>${esc(f.descricao)}</p></div></li>`).join("");
 
 // Métricas
 $("#metricas").innerHTML = metricas.map(m => `
@@ -1423,7 +1343,6 @@ const rastreio = (() => {
   function secaoDe(el) {
     if (!el || !el.closest) return null;
     if (el.closest("#player")) return { id: "player" };
-    if (el.closest("#captura")) return { id: "captura" };
     const s = el.closest("section[id], .topo, .faixa, .rodape");
     if (!s) return null;
     const id = s.id && s.tagName === "SECTION" ? s.id : s.classList.contains("topo") ? "topo" : s.classList.contains("faixa") ? "marcas" : "rodape";
@@ -1504,7 +1423,7 @@ const rastreio = (() => {
     // Guarda o formulário no painel. Devolve true se gravou.
     async formulario(form) {
       if (desligado || (form._gotcha && form._gotcha.value)) return false;
-      const tipo = form.id === "form-captura" ? "black_friday" : "formulario";
+      const tipo = "formulario";
       anotar("formulario", { alvo: tipo, secao: secaoDe(form)?.id || null });
       enviar(true);
       return rpc("portfolio_contato", { dados: {
@@ -1559,46 +1478,6 @@ formContato.addEventListener("submit", async (e) => {
   $("#caixa-form .confirmacao").focus();
 });
 
-// Card de captura: aparece após 7 segundos, uma vez por visita
-const captura = $("#captura");
-let focoAnterior = null;
-function lerSessao(chave) { try { return sessionStorage.getItem(chave); } catch (e) { return null; } }
-function gravarSessao(chave) { try { sessionStorage.setItem(chave, "1"); } catch (e) {} }
-function abrirCaptura() {
-  if (lerSessao("ofertasBlackVistas")) return;
-  gravarSessao("ofertasBlackVistas");
-  focoAnterior = document.activeElement;
-  captura.classList.add("aberta");
-  captura.setAttribute("aria-hidden", "false");
-  setTimeout(() => $("#c-nome").focus(), 50);
-}
-function fecharCaptura() {
-  captura.classList.remove("aberta");
-  captura.setAttribute("aria-hidden", "true");
-  if (focoAnterior) focoAnterior.focus();
-}
-if (!rastreio.noMapa) setTimeout(abrirCaptura, 7000);
-$("#fechar-captura").addEventListener("click", fecharCaptura);
-captura.addEventListener("click", (e) => { if (e.target === captura) fecharCaptura(); });
-document.addEventListener("keydown", (e) => {
-  if (!captura.classList.contains("aberta")) return;
-  if (e.key === "Escape") fecharCaptura();
-  if (e.key === "Tab") {
-    const focaveis = captura.querySelectorAll("button, input");
-    const primeiro = focaveis[0], ultimo = focaveis[focaveis.length - 1];
-    if (e.shiftKey && document.activeElement === primeiro) { e.preventDefault(); ultimo.focus(); }
-    else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primeiro.focus(); }
-  }
-});
-$("#form-captura").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const f = e.target;
-  if (!f.checkValidity()) { f.reportValidity(); return; }
-  const nome = f.nome.value.trim().split(" ")[0];
-  if (!(await enviarFormulario(f, $("#captura-erro")))) return;
-  f.outerHTML = `<div class="confirmacao" role="status"><div class="ok" aria-hidden="true">✓</div><h3>Combinado, ${esc(nome)}!</h3><p>As ofertas da Black vão chegar no seu e-mail em breve.</p></div>`;
-  setTimeout(fecharCaptura, 2600);
-});
 </script>
 </body>
 </html>
